@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    width: 350px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e1e8ed;
+}
+
+h2 {
+    font-size: 1.3rem;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.campo-senha input {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    color: #0284c7;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 6px;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.controle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.botoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.botoes button {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.botoes button:hover {
+    background: #e0f2fe;
+    border-color: #0284c7;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.opcoes label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.opcoes input {
+    cursor: pointer;
+}
+
+.forca {
+    margin-bottom: 15px;
+}
+
+.barra-bg {
+    width: 100%;
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 3px;
+    margin-bottom: 6px;
+    overflow: hidden;
+}
+
+#barra {
+    height: 100%;
+    width: 0%;
+    transition: 0.3s;
+}
+
+#barra.fraca {
+    width: 33%;
+    background: #ef4444;
+}
+
+#barra.media {
+    width: 66%;
+    background: #f59e0b;
+}
+
+#barra.forte {
+    width: 100%;
+    background: #0284c7;
+}
+
+#texto-forca {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #64748b;
+}
+
+#texto-tempo {
+    font-size: 0.8rem;
+    color: #64748b;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 10px;
+}

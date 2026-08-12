@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Gerador de Senha</h2>
+        
+        <div class="campo-senha">
+            <input type="text" id="senha" readonly placeholder="Sua senha">
+        </div>
+
+        <div class="controle">
+            <span>Tamanho:</span>
+            <div class="botoes">
+                <button type="button" id="btn-menos">-</button>
+                <span id="tamanho-texto">12</span>
+                <button type="button" id="btn-mais">+</button>
+            </div>
+        </div>
+
+        <div class="opcoes">
+            <label><input type="checkbox" id="maiusculas" checked> Letras maiúsculas</label>
+            <label><input type="checkbox" id="minusculas" checked> Letras minúsculas</label>
+            <label><input type="checkbox" id="numeros" checked> Números</label>
+            <label><input type="checkbox" id="simbolos"> Símbolos</label>
+        </div>
+
+        <div class="forca">
+            <div class="barra-bg">
+                <div id="barra"></div>
+            </div>
+            <p id="texto-forca">Força: Fraca</p>
+        </div>
+
+        <p id="texto-tempo">Tempo para quebrar: 0 dias</p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
